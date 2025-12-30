@@ -1,0 +1,283 @@
+MASTER DEVELOPMENT PROMPT
+Automatic Admin Panel for Company Use – Asia Grace Limited
+🎯 Objective
+
+Develop a secure, enterprise-grade, fully automatic Admin Panel exclusively for company/internal use to manage the entire digital ecosystem of Asia Grace Limited, including website, users, payments, AI systems, automation, analytics, and operations.
+
+The Admin Panel must act as the central command system of the organization.
+
+1️⃣ Admin Panel Access & Security (MANDATORY)
+🔐 Authentication
+
+Separate Admin Login URL (not accessible to clients)
+
+Login options:
+
+Email + Password
+
+Google Workspace login (OAuth)
+
+2FA / OTP (Email / Authenticator App)
+
+Password hashing & encryption
+
+Session management with auto-timeout
+
+👤 Role-Based Access Control (RBAC)
+
+Roles to be supported:
+
+Super Admin (Full access)
+
+Director / Owner
+
+Finance Admin
+
+Operations Admin
+
+Support Admin
+
+Technical Admin (limited)
+
+Each role must have custom permissions.
+
+🔒 Security Features
+
+Audit logs (who did what & when)
+
+IP restriction (optional)
+
+Login attempt throttling
+
+Admin activity history
+
+Secure API key vault for AI & payments
+
+2️⃣ Company & Website Control Module
+
+Admin should be able to:
+
+Manage company profile & branding
+
+Edit website content (CMS-like control)
+
+Manage banners, images, videos
+
+Control homepage sections
+
+Update services, pricing, offerings
+
+Enable/disable website sections dynamically
+
+Manage AI voice welcome message text
+(e.g. “Welcome to Asia Grace Limited, how can we help you?”)
+
+3️⃣ User & Client Management System
+
+Admin must be able to:
+
+View all registered users/clients
+
+Activate / deactivate users
+
+Assign plans & subscriptions
+
+View client activity logs
+
+Track user login history
+
+Manage KYC / documents (if required)
+
+Reset user passwords
+
+Impersonate user (admin-only feature for support)
+
+4️⃣ Payment, Billing & Finance Automation
+💳 Payment Gateway Control (Admin-Only)
+
+Add / remove payment gateways:
+
+Stripe
+
+Razorpay
+
+PayPal
+
+UPI (India)
+
+Multi-currency support
+
+FX conversion tracking
+
+Webhook monitoring
+
+🧾 Automatic Invoice System
+
+Auto invoice generation (PDF)
+
+Invoice numbering logic
+
+GST / VAT / Tax configuration
+
+Company branding on invoices
+
+Download, email, resend invoices
+
+Credit notes & refunds
+
+📊 Finance Dashboard
+
+Real-time revenue
+
+Currency-wise income
+
+Gateway-wise income
+
+Monthly / yearly reports
+
+Export to CSV / Excel
+
+5️⃣ AI & Automation Control Center
+
+Admin must control:
+
+AI chat assistant (enable/disable)
+
+AI voice assistant
+
+OpenAI / LLM API keys management
+
+AI usage limits
+
+AI response training using company data
+
+Prompt management system
+
+AI conversation logs
+
+Cost & token usage tracking
+
+🤖 Automation
+
+Automated emails
+
+Automated invoices
+
+Automated payment confirmations
+
+Automated reminders & alerts
+
+Workflow automation (via n8n / custom engine)
+
+6️⃣ Analytics & Business Intelligence
+
+Admin dashboard should show:
+
+Website traffic analytics
+
+Conversion rates
+
+User behavior tracking
+
+Sales funnel metrics
+
+Country-wise & currency-wise stats
+
+AI performance analytics
+
+Custom KPI builder
+
+7️⃣ Support & Operations Panel
+
+Admin can:
+
+View support tickets
+
+Monitor live chat (AI + human)
+
+Assign tickets to agents
+
+Close / reopen tickets
+
+Manage canned responses
+
+SLA tracking
+
+Email & notification templates
+
+8️⃣ System Configuration & DevOps
+
+Admin access to:
+
+Environment configuration
+
+API integrations
+
+Webhook logs
+
+Error & crash logs
+
+Feature flags (enable/disable modules)
+
+Backup & restore
+
+System health monitoring
+
+9️⃣ Technology Stack (MANDATORY STANDARD)
+Frontend
+
+React / Next.js (Admin UI)
+
+High-end UI/UX (enterprise design)
+
+Responsive (desktop & tablet)
+
+Backend
+
+Node.js or FastAPI (Python)
+
+REST + WebSocket APIs
+
+Microservice-ready architecture
+
+Database
+
+PostgreSQL (primary)
+
+Redis (cache/session)
+
+Optional: MongoDB (logs)
+
+AI
+
+OpenAI / LLM integration
+
+Vector database (Pinecone / FAISS)
+
+Prompt & context management
+
+Hosting
+
+AWS / GCP / Azure
+
+Dockerized deployment
+
+CI/CD pipeline
+
+🔟 Quality & Delivery Requirements
+
+Clean, documented code
+
+Modular & scalable architecture
+
+Enterprise-grade security
+
+Admin panel must be future-ready
+
+No template-based shortcuts
+
+Full technical documentation
+
+Admin user manual
+
+API documentation

@@ -1,0 +1,199 @@
+Professional Website & AI Platform Development Requirement
+
+Asia Grace Limited – Next-Generation Digital Platform
+
+We are seeking to design and develop a world-class, fully automated, AI-integrated corporate website and enterprise platform for Asia Grace Limited, built to the highest international standards in technology, UI/UX, security, and scalability.
+
+This project is not a basic website. It must be a smart, intelligent, and fully automated digital ecosystem combining a premium front-end experience with a powerful, secure back-end system.
+
+1. Overall Vision & Objective
+
+The goal is to build a future-ready, AI-powered corporate platform that:
+
+Reflects Asia Grace Limited as a global, innovative, and technology-driven organization
+
+Delivers a highly professional, premium user experience
+
+Automates business operations end-to-end
+
+Supports long-term scalability and expansion
+
+2. Frontend (User Experience & Design)
+
+The frontend must be high-end, visually stunning, and enterprise-grade, with a strong focus on UI/UX excellence.
+
+Key Requirements:
+
+Fully custom design (no templates or generic themes)
+
+Modern, animated, and responsive UI (desktop, tablet, mobile)
+
+Premium graphics, illustrations, and motion effects
+
+Clean corporate branding with international standards
+
+Extremely fast load speed and optimized performance
+
+SEO-optimized structure
+
+Homepage Requirement:
+
+The attached image must be used as the main hero/landing section, displayed prominently and professionally
+
+When a visitor opens the website, a soft, professional female voice assistant should greet:
+
+“Welcome to Asia Grace Limited. How may we assist you today?”
+
+This voice greeting should be:
+
+Optional (mute/unmute)
+
+Smooth, non-intrusive
+
+AI-driven or TTS-based
+
+3. AI Integration (Core Requirement)
+
+The platform must include advanced AI capabilities, such as:
+
+Live AI Chat Assistant (OpenAI / enterprise AI integration)
+
+AI-based customer support & inquiry handling
+
+Smart lead capture and routing
+
+AI-powered FAQs and knowledge base
+
+Future-ready architecture for adding more AI tools
+
+4. Authentication & Login System
+
+A secure, multi-role authentication system is required.
+
+Login Types:
+
+Client / User Login
+
+Admin / Corporate Panel Login
+
+Authentication Features:
+
+Google Login (OAuth)
+
+Email & password login
+
+Phone number login with OTP
+
+Secure password recovery
+
+Role-based access control (RBAC)
+
+Each login must redirect users to their respective dashboards.
+
+5. Client Dashboard
+
+Clients should have access to a modern, smart dashboard, including:
+
+Profile management
+
+Service subscriptions
+
+Payment history
+
+Invoices (auto-generated)
+
+AI chat support
+
+Notifications & updates
+
+6. Admin / Corporate Control Panel
+
+A powerful admin panel for Asia Grace Limited to manage the entire system.
+
+Admin Features:
+
+User & client management
+
+Service & subscription management
+
+Payment & transaction monitoring
+
+Invoice & billing control
+
+Content management (CMS)
+
+AI usage analytics
+
+System logs & security monitoring
+
+Full control over website content, services, and automation
+
+7. Payments & Billing (Automation Required)
+
+The entire billing system must be fully automated.
+
+Requirements:
+
+Integration with a cost-effective or free payment gateway (as feasible)
+
+Automatic invoice generation (PDF + email)
+
+GST / tax-ready invoice format (if required)
+
+Payment status tracking
+
+Auto-email confirmations and receipts
+
+8. Automation & Smart Features
+
+The system should minimize manual work through automation:
+
+Auto email notifications
+
+Auto onboarding workflows
+
+Auto invoice & billing cycles
+
+AI-assisted customer communication
+
+Smart forms with validation and routing
+
+9. Backend & Technology Stack
+
+The backend must be secure, scalable, and enterprise-grade.
+
+Expected Standards:
+
+Robust API-based architecture
+
+Secure database design
+
+High-level data protection & encryption
+
+Scalable infrastructure (cloud-ready)
+
+Clean, well-documented codebase
+
+10. Security & Compliance
+
+SSL & HTTPS
+
+Secure authentication & authorization
+
+Data encryption
+
+Protection against common vulnerabilities
+
+Compliance-ready architecture
+
+11. Performance & Quality Expectations
+
+Extremely fast and smooth performance
+
+Zero-lag UI interactions
+
+Professional animations and transitions
+
+International-level UI/UX standards
+
+Clean, maintainable, and future-proof code

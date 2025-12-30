@@ -1,0 +1,324 @@
+Asia Grace Limited
+Next-Generation AI-Powered Corporate Platform & Intelligent Automation System
+Master Development Requirement Document
+1. Strategic Objective & Vision
+
+Asia Grace Limited intends to design and deploy a best-in-class, enterprise-grade, AI-driven digital platform that goes far beyond a traditional corporate website.
+
+The objective is to create a fully automated, intelligent, scalable, and future-ready digital ecosystem that:
+
+Positions Asia Grace Limited as a global technology-first enterprise
+
+Reflects trust, innovation, sophistication, and premium quality
+
+Automates business operations end-to-end
+
+Integrates artificial intelligence deeply into user experience and backend workflows
+
+Supports future expansion into SaaS, AI services, analytics, and enterprise solutions
+
+This platform must be built using world-class technologies, architecture, and design principles, comparable to global leaders such as enterprise SaaS companies and AI-first organizations.
+
+2. Design Philosophy & UI/UX Excellence
+2.1 Design Standards
+
+100% custom design (no templates, no CMS themes)
+
+International corporate design language
+
+Clean, elegant, minimal yet premium visual identity
+
+Strong brand storytelling through design
+
+High-end typography, spacing, color psychology
+
+Motion design and micro-interactions that feel smooth and premium
+
+Accessibility-friendly (WCAG guidelines)
+
+2.2 UI/UX Expectations
+
+Pixel-perfect layouts
+
+Smooth page transitions and animations
+
+Intelligent content hierarchy
+
+Intuitive navigation with zero confusion
+
+Conversion-optimized design
+
+UX flows designed using real user behavior patterns
+
+Consistent experience across desktop, tablet, and mobile
+
+3. Homepage & First-Impression Experience
+3.1 Hero Section
+
+The provided image must be used as the primary hero/landing visual, displayed prominently and professionally
+
+Full-width, high-resolution presentation with subtle motion effects
+
+Overlay text and call-to-action designed with premium aesthetics
+
+3.2 AI Voice Greeting (Mandatory)
+
+Upon opening the website:
+
+A soft, professional female voice assistant greets visitors:
+
+“Welcome to Asia Grace Limited. How may we assist you today?”
+
+Voice System Requirements:
+
+Natural, human-like tone (not robotic)
+
+AI or enterprise-grade text-to-speech
+
+Optional mute/unmute control
+
+Does not auto-repeat unnecessarily
+
+Integrated seamlessly into the UI
+
+4. Artificial Intelligence (Core System Layer)
+
+AI is a core pillar, not an add-on.
+
+4.1 AI Chat & Virtual Assistant
+
+Live AI chat assistant integrated across the website
+
+Context-aware conversations
+
+Trained on company services, policies, FAQs, and documents
+
+Ability to:
+
+Answer queries
+
+Capture leads
+
+Assist clients
+
+Escalate to human support when needed
+
+4.2 AI Automation Capabilities
+
+Smart lead qualification
+
+Intelligent form handling
+
+AI-based customer support workflows
+
+Analytics-driven insights
+
+Modular AI architecture for future AI tools (recommendation engines, analytics, forecasting, etc.)
+
+5. Authentication & Identity Management System
+
+A secure, enterprise-level authentication system is required.
+
+5.1 Login Methods
+
+Google OAuth
+
+Email & password
+
+Phone number with OTP verification
+
+Secure password recovery
+
+5.2 Role-Based Access Control (RBAC)
+
+Client/User Login → Client Dashboard
+
+Admin/Corporate Login → Admin Control Panel
+
+Scalable role definitions for future roles (staff, managers, partners)
+
+Each user must be automatically redirected to the correct dashboard based on role.
+
+6. Client Dashboard (Smart User Portal)
+
+The client dashboard must feel like a premium SaaS platform.
+
+Core Features:
+
+Profile & account management
+
+Service subscription overview
+
+Payment history
+
+Auto-generated invoices (downloadable PDF)
+
+AI chat support within dashboard
+
+Notifications & announcements
+
+Secure session handling
+
+UX Requirements:
+
+Clean, minimal dashboard layout
+
+Fast loading
+
+Clear data visualization
+
+Mobile-friendly design
+
+7. Admin / Corporate Control Panel (Enterprise Command Center)
+
+A high-power, centralized admin system for complete control.
+
+Admin Capabilities:
+
+User & client management
+
+Role & permission management
+
+Service & product configuration
+
+Subscription & pricing control
+
+Payment & transaction monitoring
+
+Invoice & billing management
+
+CMS (content, pages, banners, announcements)
+
+AI system monitoring & analytics
+
+Logs, audit trails, and system health monitoring
+
+This panel must be secure, scalable, and extremely intuitive for corporate use.
+
+8. Payments, Billing & Invoicing Automation
+8.1 Payment Gateway
+
+Integration with cost-effective or free payment gateways (where technically feasible)
+
+Secure transaction handling
+
+Multi-currency readiness (future)
+
+8.2 Automated Billing System
+
+Fully automatic invoice generation
+
+Professional invoice templates
+
+PDF invoices + email delivery
+
+GST / tax-ready structure (if applicable)
+
+Payment status tracking
+
+Automated reminders and confirmations
+
+9. End-to-End Automation Framework
+
+The platform must reduce manual effort to near zero.
+
+Automation Examples:
+
+Auto user onboarding
+
+Auto service activation
+
+Auto email & notification workflows
+
+Auto invoice generation
+
+AI-assisted customer interaction
+
+Smart alerts & system notifications
+
+10. Backend Architecture & Technology Expectations
+Architecture Principles:
+
+Modular, API-driven architecture
+
+Scalable microservices-ready design
+
+Clean separation of frontend, backend, and AI services
+
+Backend Standards:
+
+Secure databases
+
+High-performance APIs
+
+Data encryption at rest and in transit
+
+Cloud-ready infrastructure
+
+Clean, documented, maintainable code
+
+11. Security, Privacy & Compliance
+
+Security is non-negotiable.
+
+Mandatory Measures:
+
+HTTPS & SSL
+
+Secure authentication & authorization
+
+Encrypted sensitive data
+
+Protection against OWASP vulnerabilities
+
+Secure session handling
+
+Audit logs & monitoring
+
+Compliance-ready architecture (future regulatory needs)
+
+12. Performance, Quality & Scalability
+
+Ultra-fast load times
+
+Smooth animations and transitions
+
+Optimized assets and code
+
+Zero UI lag
+
+Designed to handle growth in users, data, and services
+
+Long-term maintainability
+
+13. Future-Readiness & Expandability
+
+The system must be built to support:
+
+New AI tools and models
+
+SaaS product launches
+
+Mobile apps (iOS & Android)
+
+Advanced analytics dashboards
+
+Enterprise integrations (CRM, ERP, APIs)
+
+14. Final Expectation Statement
+
+Asia Grace Limited expects:
+
+Top-tier engineering
+
+Elite UI/UX design
+
+Deep AI integration
+
+Full automation
+
+Enterprise-grade security
+
+Global-standard quality
+
+This platform should clearly communicate that Asia Grace Limited operates at the highest professional and technological level worldwide.

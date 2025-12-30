@@ -1,0 +1,158 @@
+Backend Development, Ownership & Management Requirement
+Asia Grace Limited – Critical System Clause
+1. Full Backend Development (Mandatory)
+
+The selected development team must design, build, deploy, and document the complete backend system for the Asia Grace Limited platform.
+
+This includes, but is not limited to:
+
+Core Backend Responsibilities:
+
+Complete backend architecture design
+
+API development (REST / GraphQL)
+
+Authentication & authorization services
+
+Role-based access control (RBAC)
+
+Business logic implementation
+
+AI orchestration & integrations
+
+Payment & billing services
+
+Invoice generation engine
+
+Notification & automation services
+
+Database design, optimization, and maintenance
+
+The backend must not rely on third-party CMS platforms (e.g., WordPress, Wix, Shopify).
+
+2. Backend Hosting, Deployment & Control
+
+The backend must be:
+
+Deployed on cloud infrastructure owned and controlled by Asia Grace Limited
+
+Fully containerized (Docker-based)
+
+Scalable and cloud-agnostic (AWS / GCP / Azure)
+
+Deployment Requirements:
+
+Separate environments:
+
+Development
+
+Staging
+
+Production
+
+Secure CI/CD pipelines
+
+Version-controlled source code (Git)
+
+3. Backend Admin & Management Interfaces
+3.1 Corporate Admin Panel
+
+A dedicated backend management panel must be developed to allow Asia Grace Limited to:
+
+Manage users and roles
+
+Control services, pricing, and subscriptions
+
+Monitor payments and invoices
+
+View AI usage analytics
+
+Manage content and system settings
+
+Access logs, audit trails, and reports
+
+This admin panel must provide full operational control without dependency on developers for daily tasks.
+
+4. Ongoing Backend Management & Maintenance (Critical)
+
+The development team must also provide backend management and long-term support, including:
+
+Operational Responsibilities:
+
+Server monitoring
+
+Performance optimization
+
+Security updates & patches
+
+Database backups & recovery
+
+API uptime monitoring
+
+AI model & integration maintenance
+
+Payment gateway updates
+
+Bug fixes & system upgrades
+
+5. Security & Data Ownership (Non-Negotiable)
+
+All backend data must remain the exclusive property of Asia Grace Limited
+
+No shared servers or shared databases
+
+Full admin access must be handed over
+
+Secure credential management
+
+Compliance with best security practices
+
+6. Documentation & Knowledge Transfer
+
+The development team must deliver:
+
+Backend architecture documentation
+
+API documentation
+
+Database schema documentation
+
+Deployment & scaling guide
+
+Admin usage manuals
+
+Security & disaster recovery procedures
+
+7. Post-Launch Support Models (Choose One)
+
+The vendor must offer at least one of the following:
+
+Option A – AMC (Annual Maintenance Contract)
+
+Fixed monthly support
+
+SLA-based response times
+
+Security & feature updates
+
+Option B – Dedicated Backend Support Team
+
+On-demand or retainer-based
+
+Priority issue handling
+
+Continuous improvements
+
+8. Acceptance Criteria
+
+The project will be considered complete only when:
+
+Backend is fully functional, stable, and secure
+
+Admin panel provides complete control
+
+Documentation is delivered
+
+Source code and cloud access are handed over
+
+Monitoring and backup systems are active

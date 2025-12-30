@@ -1,0 +1,357 @@
+openapi: 3.0.3
+info:
+  title: Asia Grace Limited API
+  description: AI-powered enterprise platform API for trading systems, document Q&A, and user management.
+  version: 1.0.0
+  contact:
+    name: Asia Grace Limited
+    email: support@asiagrace.com
+
+servers:
+  - url: http://localhost:5000
+    description: Development server
+  - url: https://asia-grace.replit.app
+    description: Production server
+
+paths:
+  /api/auth/register:
+    post:
+      summary: Register a new user
+      tags: [Authentication]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, displayName, password]
+              properties:
+                email:
+                  type: string
+                  format: email
+                displayName:
+                  type: string
+                  minLength: 2
+                password:
+                  type: string
+                  minLength: 8
+      responses:
+        201:
+          description: User registered successfully
+        400:
+          description: Invalid input or email already registered
+
+  /api/auth/login:
+    post:
+      summary: User login
+      tags: [Authentication]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, password]
+              properties:
+                email:
+                  type: string
+                  format: email
+                password:
+                  type: string
+      responses:
+        200:
+          description: Login successful
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  user:
+                    $ref: '#/components/schemas/User'
+                  token:
+                    type: string
+
+  /api/auth/me:
+    get:
+      summary: Get current user
+      tags: [Authentication]
+      security:
+        - bearerAuth: []
+      responses:
+        200:
+          description: Current user info
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+
+  /api/dashboard/stats:
+    get:
+      summary: Get dashboard statistics
+      tags: [Dashboard]
+      security:
+        - bearerAuth: []
+      responses:
+        200:
+          description: Dashboard statistics
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  apiKeys:
+                    type: integer
+                  documents:
+                    type: integer
+                  requests:
+                    type: string
+                  cost:
+                    type: string
+
+  /api/dashboard/usage:
+    get:
+      summary: Get usage events
+      tags: [Dashboard]
+      security:
+        - bearerAuth: []
+      responses:
+        200:
+          description: List of usage events
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/UsageEvent'
+
+  /api/documents:
+    get:
+      summary: List user documents
+      tags: [Documents]
+      security:
+        - bearerAuth: []
+      responses:
+        200:
+          description: List of documents
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Document'
+    post:
+      summary: Upload a document
+      tags: [Documents]
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [title, content]
+              properties:
+                title:
+                  type: string
+                content:
+                  type: string
+                sourceFilename:
+                  type: string
+      responses:
+        201:
+          description: Document uploaded and chunked
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Document'
+
+  /api/documents/search:
+    post:
+      summary: Search documents with Q&A
+      tags: [Documents]
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [query]
+              properties:
+                query:
+                  type: string
+                limit:
+                  type: integer
+                  default: 5
+      responses:
+        200:
+          description: Search results with citations
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    documentId:
+                      type: string
+                    chunkIndex:
+                      type: integer
+                    content:
+                      type: string
+                    citation:
+                      type: string
+
+  /api/conversations:
+    get:
+      summary: List conversations
+      tags: [AI Chat]
+      security:
+        - bearerAuth: []
+      responses:
+        200:
+          description: List of conversations
+    post:
+      summary: Create a new conversation
+      tags: [AI Chat]
+      security:
+        - bearerAuth: []
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                title:
+                  type: string
+      responses:
+        201:
+          description: Conversation created
+
+  /api/conversations/{id}/messages:
+    post:
+      summary: Send a message (streaming response)
+      tags: [AI Chat]
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [content]
+              properties:
+                content:
+                  type: string
+      responses:
+        200:
+          description: Streaming response (SSE)
+          content:
+            text/event-stream:
+              schema:
+                type: string
+
+  /api/admin/users:
+    get:
+      summary: List all users (admin)
+      tags: [Admin]
+      security:
+        - bearerAuth: []
+      responses:
+        200:
+          description: List of users
+    post:
+      summary: Create a new user (admin)
+      tags: [Admin]
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, displayName, role]
+              properties:
+                email:
+                  type: string
+                displayName:
+                  type: string
+                role:
+                  type: string
+                  enum: [super_admin, director, finance_admin, operations_admin, support_admin, technical_admin, staff, client]
+                password:
+                  type: string
+      responses:
+        200:
+          description: User created
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
+  schemas:
+    User:
+      type: object
+      properties:
+        id:
+          type: string
+        email:
+          type: string
+        displayName:
+          type: string
+        role:
+          type: string
+        status:
+          type: string
+        createdAt:
+          type: string
+          format: date-time
+
+    Document:
+      type: object
+      properties:
+        id:
+          type: string
+        title:
+          type: string
+        sourceFilename:
+          type: string
+        status:
+          type: string
+        chunkCount:
+          type: integer
+        createdAt:
+          type: string
+          format: date-time
+
+    UsageEvent:
+      type: object
+      properties:
+        id:
+          type: integer
+        userId:
+          type: string
+        eventType:
+          type: string
+        tokensIn:
+          type: integer
+        tokensOut:
+          type: integer
+        costUsd:
+          type: number
+        createdAt:
+          type: string
+          format: date-time
